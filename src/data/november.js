@@ -771,5 +771,32 @@ export const november = [
       }
     ],
     "audioFile": "november-28.webm"
+  },
+  {
+    "day": 29,
+    "date": "29 Nëntor",
+    "videoId": "z4-tPaNRmho",
+    "readings": [
+      {
+        "title": "1 I Kronikave 26",
+        "start": 0
+      },
+      {
+        "title": "1 I Kronikave 27",
+        "start": 279
+      },
+      {
+        "title": "2 E Pjetrit 1",
+        "start": 580
+      },
+      {
+        "title": "Mikea 4",
+        "start": 763
+      },
+      {
+        "title": "Luka 13",
+        "start": 903
+      }
+    ]
   }
 ]
