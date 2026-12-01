@@ -10,6 +10,7 @@ import { august } from './august'
 import { september } from './september'
 import { october } from './october'
 import { november } from './november'
+import { december } from './december'
 
 export const MONTHS = [
   { key: 'january', label: 'Janar', days: january },
@@ -22,5 +23,6 @@ export const MONTHS = [
   { key: 'august', label: 'Gusht', days: august },
   { key: 'september', label: 'Shtator', days: september },
   { key: 'october', label: 'Tetor', days: october },
-  { key: 'november', label: 'Nëntor', days: november }
+  { key: 'november', label: 'Nëntor', days: november },
+  { key: 'december', label: 'Dhjetor', days: december }
 ]
