@@ -23,5 +23,28 @@ export const december = [
       }
     ],
     "audioFile": "december-1.webm"
+  },
+  {
+    "day": 2,
+    "date": "2 Dhjetor",
+    "videoId": "5g75Qph-VhA",
+    "readings": [
+      {
+        "title": "2 I Kronikave 1",
+        "start": 0
+      },
+      {
+        "title": "1 E Gjonit 1",
+        "start": 196
+      },
+      {
+        "title": "Mikea 7",
+        "start": 280
+      },
+      {
+        "title": "Luka 16",
+        "start": 474
+      }
+    ]
   }
 ]
