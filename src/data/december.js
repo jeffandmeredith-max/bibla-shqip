@@ -47,5 +47,28 @@ export const december = [
       }
     ],
     "audioFile": "december-2.webm"
+  },
+  {
+    "day": 3,
+    "date": "3 Dhjetor",
+    "videoId": "WTmazHJB7Hg",
+    "readings": [
+      {
+        "title": "2 I Kronikave 2",
+        "start": 0
+      },
+      {
+        "title": "1 E Gjonit 2",
+        "start": 212
+      },
+      {
+        "title": "Nahumi 1",
+        "start": 439
+      },
+      {
+        "title": "Luka 17",
+        "start": 578
+      }
+    ]
   }
 ]
