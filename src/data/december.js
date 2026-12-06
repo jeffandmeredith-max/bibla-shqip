@@ -127,5 +127,28 @@ export const december = [
       }
     ],
     "audioFile": "december-5.webm"
+  },
+  {
+    "day": 6,
+    "date": "6 Dhjetor",
+    "videoId": "vKZy2wwGMzI",
+    "readings": [
+      {
+        "title": "2 I Kronikave 6:12~42",
+        "start": 0
+      },
+      {
+        "title": "1 E Gjonit 5",
+        "start": 344
+      },
+      {
+        "title": "Habakuku 1",
+        "start": 501
+      },
+      {
+        "title": "Luka 20",
+        "start": 653
+      }
+    ]
   }
 ]
