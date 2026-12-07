@@ -173,6 +173,7 @@ export const december = [
         "title": "Luka 21",
         "start": 512
       }
-    ]
+    ],
+    "audioFile": "december-7.webm"
   }
 ]
