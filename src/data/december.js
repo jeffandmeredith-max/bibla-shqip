@@ -175,5 +175,28 @@ export const december = [
       }
     ],
     "audioFile": "december-7.webm"
+  },
+  {
+    "day": 8,
+    "date": "8 Dhjetor",
+    "videoId": "tjCsjDYh928",
+    "readings": [
+      {
+        "title": "2 I Kronikave 8",
+        "start": 0
+      },
+      {
+        "title": "3 E Gjonit 1",
+        "start": 186
+      },
+      {
+        "title": "Habakuku 3",
+        "start": 285
+      },
+      {
+        "title": "Luka 22",
+        "start": 458
+      }
+    ]
   }
 ]
