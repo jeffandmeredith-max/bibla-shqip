@@ -198,5 +198,28 @@ export const december = [
         "start": 458
       }
     ]
+  },
+  {
+    "day": 9,
+    "date": "9 Dhjetor",
+    "videoId": "-jJ0F8Qb66w",
+    "readings": [
+      {
+        "title": "2 I Kronikave 8",
+        "start": 0
+      },
+      {
+        "title": "3 E Gjonit 1",
+        "start": 312
+      },
+      {
+        "title": "Habakuku 3",
+        "start": 524
+      },
+      {
+        "title": "Luka 22",
+        "start": 694
+      }
+    ]
   }
 ]
