@@ -221,5 +221,28 @@ export const december = [
         "start": 694
       }
     ]
+  },
+  {
+    "day": 10,
+    "date": "10 Dhjetor",
+    "videoId": "fCaMWzx3ZjY",
+    "readings": [
+      {
+        "title": "2 I Kronikave 10",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 1",
+        "start": 199
+      },
+      {
+        "title": "Sofonia 2",
+        "start": 403
+      },
+      {
+        "title": "Luka 24",
+        "start": 591
+      }
+    ]
   }
 ]
