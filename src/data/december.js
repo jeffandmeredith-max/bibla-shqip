@@ -197,7 +197,8 @@ export const december = [
         "title": "Luka 22",
         "start": 458
       }
-    ]
+    ],
+    "audioFile": "december-8.webm"
   },
   {
     "day": 9,
@@ -220,7 +221,8 @@ export const december = [
         "title": "Luka 22",
         "start": 694
       }
-    ]
+    ],
+    "audioFile": "december-9.webm"
   },
   {
     "day": 10,
@@ -243,7 +245,8 @@ export const december = [
         "title": "Luka 24",
         "start": 591
       }
-    ]
+    ],
+    "audioFile": "december-10.webm"
   },
   {
     "day": 11,
@@ -270,6 +273,7 @@ export const december = [
         "title": "Gjoni 1",
         "start": 800
       }
-    ]
+    ],
+    "audioFile": "december-11.webm"
   }
 ]
