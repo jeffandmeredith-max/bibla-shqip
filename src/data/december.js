@@ -244,5 +244,32 @@ export const december = [
         "start": 591
       }
     ]
+  },
+  {
+    "day": 11,
+    "date": "11 Dhjetor",
+    "videoId": "g1_Lj6a7r7c",
+    "readings": [
+      {
+        "title": "2 I Kronikave 11",
+        "start": 0
+      },
+      {
+        "title": "2 I Kronikave 12",
+        "start": 187
+      },
+      {
+        "title": "Zbulesa 2",
+        "start": 350
+      },
+      {
+        "title": "Sofonia 3",
+        "start": 598
+      },
+      {
+        "title": "Gjoni 1",
+        "start": 800
+      }
+    ]
   }
 ]
