@@ -275,5 +275,28 @@ export const december = [
       }
     ],
     "audioFile": "december-11.webm"
+  },
+  {
+    "day": 12,
+    "date": "12 Dhjetor",
+    "videoId": "9RFvaTpR4M4",
+    "readings": [
+      {
+        "title": "2 I Kronikave 13",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 3",
+        "start": 236
+      },
+      {
+        "title": "Hagai 1",
+        "start": 421
+      },
+      {
+        "title": "Gjoni 2",
+        "start": 572
+      }
+    ]
   }
 ]
