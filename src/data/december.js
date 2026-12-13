@@ -299,5 +299,11 @@ export const december = [
       }
     ],
     "audioFile": "december-12.webm"
+  },
+  {
+    "day": 13,
+    "date": "13 Dhjetor",
+    "videoId": "M8mCFDzCWWo",
+    "readings": []
   }
 ]
