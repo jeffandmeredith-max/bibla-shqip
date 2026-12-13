@@ -304,6 +304,27 @@ export const december = [
     "day": 13,
     "date": "13 Dhjetor",
     "videoId": "M8mCFDzCWWo",
-    "readings": []
+    "readings": [
+      {
+        "title": "2 I Kronikave 14",
+        "start": 0
+      },
+      {
+        "title": "2 I Kronikave 15",
+        "start": 162
+      },
+      {
+        "title": "Zbulesa 4",
+        "start": 329
+      },
+      {
+        "title": "Hagai 2",
+        "start": 457
+      },
+      {
+        "title": "Gjoni 3",
+        "start": 670
+      }
+    ]
   }
 ]
