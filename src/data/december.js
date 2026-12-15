@@ -351,5 +351,28 @@ export const december = [
       }
     ],
     "audioFile": "december-14.webm"
+  },
+  {
+    "day": 15,
+    "date": "15 Dhjetor",
+    "videoId": "4DqEzYvU1Cs",
+    "readings": [
+      {
+        "title": "2 I Kronikave 17",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 6",
+        "start": 159
+      },
+      {
+        "title": "Zakaria 2",
+        "start": 331
+      },
+      {
+        "title": "Gjoni 5",
+        "start": 429
+      }
+    ]
   }
 ]
