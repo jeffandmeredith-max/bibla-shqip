@@ -373,6 +373,7 @@ export const december = [
         "title": "Gjoni 5",
         "start": 429
       }
-    ]
+    ],
+    "audioFile": "december-15.webm"
   }
 ]
