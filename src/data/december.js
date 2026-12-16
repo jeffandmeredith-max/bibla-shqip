@@ -380,6 +380,23 @@ export const december = [
     "day": 16,
     "date": "16 Dhjetor",
     "videoId": "cM-qP0QydyM",
-    "readings": []
+    "readings": [
+      {
+        "title": "2 I Kronikave 18",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 7",
+        "start": 367
+      },
+      {
+        "title": "Zakaria 3",
+        "start": 536
+      },
+      {
+        "title": "Gjoni 6",
+        "start": 640
+      }
+    ]
   }
 ]
