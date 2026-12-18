@@ -427,5 +427,28 @@ export const december = [
       }
     ],
     "audioFile": "december-17.webm"
+  },
+  {
+    "day": 18,
+    "date": "18 Dhjetor",
+    "videoId": "VvtT_AVILwA",
+    "readings": [
+      {
+        "title": "2 I Kronikave 21",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 9",
+        "start": 206
+      },
+      {
+        "title": "Zakaria 5",
+        "start": 400
+      },
+      {
+        "title": "Gjoni 8",
+        "start": 500
+      }
+    ]
   }
 ]
