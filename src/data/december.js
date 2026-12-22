@@ -501,7 +501,8 @@ export const december = [
         "title": "Gjoni 10",
         "start": 597
       }
-    ]
+    ],
+    "audioFile": "december-20.webm"
   },
   {
     "day": 21,
@@ -524,7 +525,8 @@ export const december = [
         "title": "Gjoni 11",
         "start": 679
       }
-    ]
+    ],
+    "audioFile": "december-21.webm"
   },
   {
     "day": 22,
@@ -547,6 +549,7 @@ export const december = [
         "title": "Gjoni 12",
         "start": 580
       }
-    ]
+    ],
+    "audioFile": "december-22.webm"
   }
 ]
