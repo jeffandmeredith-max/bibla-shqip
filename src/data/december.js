@@ -525,5 +525,28 @@ export const december = [
         "start": 679
       }
     ]
+  },
+  {
+    "day": 22,
+    "date": "22 Dhjetor",
+    "videoId": "wFEsQpawldY",
+    "readings": [
+      {
+        "title": "2 I Kronikave 26",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 13",
+        "start": 230
+      },
+      {
+        "title": "Zakaria 9",
+        "start": 403
+      },
+      {
+        "title": "Gjoni 12",
+        "start": 580
+      }
+    ]
   }
 ]
