@@ -603,5 +603,32 @@ export const december = [
       }
     ],
     "audioFile": "december-24.webm"
+  },
+  {
+    "day": 25,
+    "date": "25 Dhjetor",
+    "videoId": "Uh-OKAmiAco",
+    "readings": [
+      {
+        "title": "2 I Kronikave 30",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 16",
+        "start": 301
+      },
+      {
+        "title": "Zakaria 12",
+        "start": 485
+      },
+      {
+        "title": "Zakaria 13:1",
+        "start": 637
+      },
+      {
+        "title": "Gjoni 15",
+        "start": 651
+      }
+    ]
   }
 ]
