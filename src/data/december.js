@@ -631,5 +631,28 @@ export const december = [
       }
     ],
     "audioFile": "december-25.webm"
+  },
+  {
+    "day": 26,
+    "date": "26 Dhjetor",
+    "videoId": "xlmRdVcyC6A",
+    "readings": [
+      {
+        "title": "2 I Kronikave 31",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 17",
+        "start": 259
+      },
+      {
+        "title": "Zakaria 13:2~9",
+        "start": 429
+      },
+      {
+        "title": "Gjoni 16",
+        "start": 522
+      }
+    ]
   }
 ]
