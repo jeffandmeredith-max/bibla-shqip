@@ -724,5 +724,28 @@ export const december = [
         "start": 744
       }
     ]
+  },
+  {
+    "day": 30,
+    "date": "30 Dhjetor",
+    "videoId": "r7nCQ5yYwvw",
+    "readings": [
+      {
+        "title": "2 I Kronikave 35",
+        "start": 0
+      },
+      {
+        "title": "Zbulesa 21",
+        "start": 311
+      },
+      {
+        "title": "Malakia 3",
+        "start": 559
+      },
+      {
+        "title": "Gjoni 20",
+        "start": 754
+      }
+    ]
   }
 ]
